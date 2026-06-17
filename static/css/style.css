@@ -1,0 +1,44 @@
+body{
+background: linear-gradient(135deg,#020617,#1e293b);
+color:white;
+font-family: 'Segoe UI';
+text-align:center;
+margin:0;
+}
+
+.hero{
+margin-top:150px;
+}
+
+button{
+background:#3b82f6;
+padding:10px;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.card{
+background: rgba(255,255,255,0.05);
+padding:20px;
+margin:20px auto;
+border-radius:12px;
+width:300px;
+}
+
+.bar{
+height:12px;
+background:#334155;
+border-radius:10px;
+}
+
+#fill{
+height:100%;
+width:0%;
+transition:1s;
+}
+
+#map{
+height:300px;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚦 Traffic Risk Dashboard</h1>
+
+<div class="card">
+
+<input type="text" id="locationInput" placeholder="Enter city">
+
+<select id="vehicle">
+<option>Car</option>
+<option>Bike</option>
+<option>Truck</option>
+</select>
+
+<select id="traffic">
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+</select>
+
+<input type="number" id="visibility" placeholder="Visibility">
+
+<button onclick="predict()">Predict</button>
+
+</div>
+
+<div class="card">
+
+<h2 id="riskText">Risk: 0%</h2>
+
+<div class="bar">
+<div id="fill"></div>
+</div>
+
+<h3 id="level"></h3>
+<p id="suggestion"></p>
+
+</div>
+
+<div class="card">
+<p id="weatherInfo"></p>
+</div>
+
+<div class="card">
+<div id="map"></div>
+</div>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

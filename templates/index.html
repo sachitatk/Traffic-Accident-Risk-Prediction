@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Accident Risk Prediction</h2>
+
+<select id="weather">
+<option value="0">Clear</option>
+<option value="1">Rain</option>
+<option value="2">Fog</option>
+</select>
+
+<select id="traffic">
+<option value="1">Low</option>
+<option value="2">Medium</option>
+<option value="3">High</option>
+</select>
+
+<input type="number" id="visibility" placeholder="Visibility">
+
+<button onclick="predict()">Predict</button>
+
+<h3 id="riskText">Risk: 0%</h3>
+<div class="bar"><div id="fill"></div></div>
+<h3 id="level"></h3>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
